@@ -1,0 +1,50 @@
+.intro{
+    border:1px solid pink;
+    border-radius:10px;
+    
+    top:0px;
+    display:flex;
+    flex-direction: column;
+    align-items:center;
+    justify-content: center;
+}
+h1{
+    text-align:center;
+    color:pink;
+    padding:10px;
+    padding-left:50px;
+    padding-right:50px;
+    border-radius:10px;
+    border:1px solid rebeccapurple;
+}
+body{
+    color:white;
+    background-color:black;
+}
+h3{
+    text-align:center;
+    color:blueviolet;
+    text-decoration: underline;
+    margin-bottom:100px;
+}
+.oclt p, .oclt a{
+    margin-top:10px;
+}
+
+
+.content{
+    border:1px solid white;
+    padding:20px;
+    border-radius:10px;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+}
+#desb{
+    padding:15px;
+    background-color:pink;
+    color:black;
+    font-weight: bold;
+    border:1px solid rebeccapurple;
+    border-radius:10px;
+}
